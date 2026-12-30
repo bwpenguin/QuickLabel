@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quicklabel"
+version = "1.0.0b1"
+description = "Offline YOLO bounding box annotation and manual relabeling"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[project.gui-scripts]
+quicklabel = "quicklabel.main:main"
+
+[tool.setuptools]
+packages = ["quicklabel", "quicklabel.assets", "quicklabel.help"]
+package-dir = {quicklabel = "src/quicklabel", "quicklabel.assets" = "assets", "quicklabel.help" = "docs"}
+
+[tool.setuptools.package-data]
+"quicklabel.assets" = ["QuickLabel.svg"]
+"quicklabel.help" = ["user-guide.md"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+qt_api = "pyside6"
