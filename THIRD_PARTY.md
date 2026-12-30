@@ -8,4 +8,4 @@
 | PyInstaller | 构建工具及启动器 | [PyInstaller](https://pyinstaller.org/) |
 | pytest、pytest-qt | 开发测试 | [pytest](https://pytest.org/)、[pytest-qt](https://pypi.org/project/pytest-qt/) |
 
-版本以依赖清单及构建环境为准。此清单用于内部核对，尚未逐项核实最终二进制、Qt 插件及其传递依赖的授权、许可文本和分发材料。对外发布前应完成复核。
+版本以依赖清单及构建环境为准。本清单用于依赖核对，尚未逐项核实最终二进制、Qt 插件及其传递依赖的授权、许可文本和分发材料。对外发布前应完成复核。

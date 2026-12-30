@@ -1,8 +1,8 @@
 # 版本记录
 
-## 未发布 · v1.0.0-beta.1
+## [v1.0.0-beta.1](https://github.com/bwpenguin/QuickLabel/releases/tag/v1.0.0-beta.1) · 首次公开预发布
 
-首次 Beta 测试基线。此前的版本号仅用于本地迭代，没有对外发布。
+本次发布源码，包含演示数据与 Windows 本地构建脚本。
 
 ### 标注与复核
 
@@ -18,4 +18,4 @@
 
 ### 测试范围
 
-已知测试范围与尚待验证的场景见[测试说明](docs/testing.md)。正式发布时再补充发布日期。
+已知测试范围与尚待验证的场景见[测试说明](docs/testing.md)。

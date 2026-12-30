@@ -24,7 +24,7 @@ try {
     if ($LASTEXITCODE) {throw 'Build failed'}
     Copy-Item docs/user-guide.md "$app\使用说明.md"
     Copy-Item examples/hand_classes.txt "$app\手套类别.txt"
-    Copy-Item THIRD_PARTY.md $app
+    Copy-Item THIRD_PARTY.md,LICENSE $app
     Compress-Archive -LiteralPath $app -DestinationPath "$Destination\$name.zip"
     $hash=(Get-FileHash -LiteralPath "$Destination\$name.zip" -Algorithm SHA256).Hash
     "$hash  $name.zip" | Set-Content "$Destination\$name.sha256" -Encoding ascii
